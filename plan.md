@@ -1,6 +1,6 @@
 # Fracture Healing teaching plan
 
-Video approval received on December 15, 2026. [Netlify site](https://dr-garcia-fracture-healing.netlify.app/) · [GitHub](https://github.com/victogarcia4/fracture-healing) · [Chapter home](https://dr-garcia-bones.netlify.app/)
+Video approval received on December 15, 2026. [Netlify site](https://dr-garcia-fracture-healing.netlify.app/) · [GitHub](https://github.com/victogarcia4/fracture-healing) · [Chapter home](https://dr-garcia-bones-and-joints.netlify.app/)
 
 How does a blood clot give way to a strong bony bridge?
 

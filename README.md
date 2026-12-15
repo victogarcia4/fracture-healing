@@ -11,7 +11,7 @@ Choose a chapter, listen with still frames or use the timed transcript. Identify
 
 OpenStax, *Anatomy and Physiology 2e* · [Section 6.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-5-fractures-bone-repair) · [Section 6.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-4-bone-formation-and-development)
 
-Video approval received on December 15, 2026. [Netlify site](https://dr-garcia-fracture-healing.netlify.app/) · [GitHub](https://github.com/victogarcia4/fracture-healing) · [Chapter home](https://dr-garcia-bones.netlify.app/)
+Video approval received on December 15, 2026. [Netlify site](https://dr-garcia-fracture-healing.netlify.app/) · [GitHub](https://github.com/victogarcia4/fracture-healing) · [Chapter home](https://dr-garcia-bones-and-joints.netlify.app/)
 
 [Repository](https://github.com/victogarcia4/fracture-healing) · [Plan](plan.md) · [Handoff](handoff.md)
 
